@@ -62,8 +62,10 @@ Possible values: [flat, flat-square, plastic, badge, for-the-badge, social] -->
 sudo mkdir -p /etc/xbps.d
 ```
 
-```sh
-printf "repository=https://github.com/xlibre-void/oldstable/releases/latest/download" | sudo tee /etc/xbps.d/99-repository-xlibre-oldstable.conf
+```bash
+printf '%s\n' \
+  'repository=https://github.com/xlibre-void/oldstable/releases/latest/download' \
+  | sudo tee /etc/xbps.d/99-repository-xlibre-oldstable.conf
 ```
 
 > [!IMPORTANT]
