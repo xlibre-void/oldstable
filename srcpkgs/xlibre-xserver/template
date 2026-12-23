@@ -2,7 +2,7 @@
 
 pkgname=xlibre-xserver
 version=25.0.0.27
-revision=1
+revision=2
 build_style=meson
 configure_args="
 	-Dipv6=true
@@ -88,12 +88,12 @@ distfiles="https://github.com/X11Libre/xserver/archive/refs/tags/xlibre-xserver-
 checksum=9c89e1e18c82485a889325efedfd2ddd20f89223fb45237dcd47f15db522368c
 provides="
 	xorg-server-${version}_${revision}
-	xserver-abi-extension-10_1
-	xserver-abi-input-24_1
-	xserver-abi-video-25_1
+	xserver-abi-extension-11_1
+	xserver-abi-input-26_1
+	xserver-abi-video-28_1
 	xf86-video-modesetting-1_1
 "
-# provides="xserver-abi-extension-11_1 xserver-abi-input-26_1 xserver-abi-video-28_1 xf86-video-modesetting-1_1"
+# provides="xserver-abi-extension-10_1 xserver-abi-input-24_1 xserver-abi-video-25_1 xf86-video-modesetting-1_1"
 replaces="
 	xf86-video-modesetting>=0
 	glamor-egl>=0
